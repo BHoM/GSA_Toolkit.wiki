@@ -38,7 +38,7 @@ For the MaterialType enum the following type in GSA will be used:
 | Glass | Glass | |
 | Cable | N/A | When read out non supported types will default to steel|
 
-##Loading
+## Loading
 
 |BHoM Type | GSA  Type | Notes |
 |-----------|----------|---------|
