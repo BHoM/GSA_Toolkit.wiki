@@ -40,6 +40,8 @@ For the MaterialType enum the following type in GSA will be used:
 
 ## Section Profiles
 
+IN PRGRESS
+
 When pushing a section property, the adapter first tries to create a catalogue section (CAT) based on the name of the section. If that fails it reverts to trying to create a Standard section.
 For the standard sections (STD) some properties will be ignored. This will be true for both creating and reading, these properties are:
 1. Any corner, fillet or toe radius
