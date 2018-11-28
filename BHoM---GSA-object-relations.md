@@ -43,7 +43,7 @@ For the MaterialType enum the following type in GSA will be used:
 |BHoM Type | GSA  Type | Notes |
 |-----------|----------|---------|
 | Loadcase | Load case | |
-| LoadCombinations | Analysis Task + Analysis Case | Will create one Analysis Task with one Analysis Case in it, matching the combination in the BHoM case. For task type refer to: **Insert link to Gsa BHoM additions** |
+| LoadCombinations | Analysis Task + Analysis Case | Will create one Analysis Task [of a specified type](https://github.com/BuroHappoldEngineering/GSA_Toolkit/wiki/GSA-specific-adapter-features#load-combination-type) with one Analysis Case in it, matching the combination in the BHoM case. |
 | GravityLoad | Gravity Load | |
 | PointForce | Node Load | Will create one load per each non-zero component in the Force Vector and the same for the Moment vector|
 | PointDisplacement | Applied Displacement | Will create one load per each non-zero component in the Translation Vector and the same for the Rotation vector|
