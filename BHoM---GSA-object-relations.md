@@ -57,4 +57,16 @@ For the MaterialType enum the following type in GSA will be used:
 | AreaUniformalyDistributedLoad | Face load - uniform | Will create one load per each non-zero component in the Pressure Vector |
 | AreaTemperatureLoad | _Not Implemented_ ||
 
+## Results
 
+|BHoM Type | GSA  Type | Default Axis |Notes |
+|-----------|----------|---------|--------|
+| NodeReaction | Nodal Result - Reaction | Global | |
+| NodeDisplacement | Nodal Result - Displacements | Global | |
+| BarForce | Beam Forces and Moments | Local | |
+| BarDeformation | Beam Displacements | Local | |
+| BarStress | Beam Stresses | Local | |
+| BarStrain | Beam Strains | Local | |
+| MeshResults | - | - | Mesh results not yet implemented |
+| GlobalReactions | Total Reactions | Global | Will be taken as the sum of the reactions at Restraints, Spring Supports, Ground Springs and Soild Supports |
+| ModalDynamics | Global Results - Dynamic Summary | Global | Will be taken as the sum of the reactions at Restraints, Spring Supports, Ground Springs and Soild Supports |
