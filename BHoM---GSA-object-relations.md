@@ -2,17 +2,17 @@ The following outlines what BHoM type that corresponds to each of the GSA types 
 
 ## Elements
 
-|BHoM type | GSA type | Notes |
-|-----------|----------|---------|
-| Bar  | Beam | For BarFEAType= Flexural| 
-| Bar  | Bar| For BarFEAType= Axial| 
-| Bar  | Tie| For BarFEAType= TensionOnly| 
-| Bar  | Strut| For BarFEAType= CompressionOnly| 
-| Node | Node | | |
-| MeshFace | Tri3/Quad4 | 3 Nodes - Tri3, 4 Nodes-Quad4  **BHoM class to be depricated** |
-| FeMesh | Tri3/Quad4 | While pushing will create one Tri3/Quad4 per face in the mesh | 
-| RigidLink | Link | Will create one link element for each  slave node | 
-| PanelPlanar | _NotSupported_ | | 
+|BHoM type | GSA type | Notes | Implementation |
+|:-----------|:----------|:---------|:---|
+| Bar  | Beam | For BarFEAType= Flexural| <ul><li>[x] Read </li><li>[x] Write </li></ul> |
+| Bar  | Bar| For BarFEAType= Axial|  <ul><li>[x] Read </li><li>[x] Write </li></ul> |
+| Bar  | Tie| For BarFEAType= TensionOnly|   <ul><li>[x] Read </li><li>[x] Write </li></ul> |
+| Bar  | Strut| For BarFEAType= CompressionOnly|   <ul><li>[x] Read </li><li>[x] Write </li></ul> |
+| Node | Node | |  <ul><li>[x] Read </li><li>[x] Write </li></ul> |
+| MeshFace | Tri3/Quad4 | 3 Nodes - Tri3, 4 Nodes-Quad4  **BHoM class to be depricated** |  <ul><li>[x] Read </li><li>[x] Write </li></ul> |
+| FeMesh | Tri3/Quad4 | While pushing will create one Tri3/Quad4 per face in the mesh |  <ul><li>[ ] Read </li><li>[ ] Write </li></ul> |
+| RigidLink | Link | Will create one link element for each  slave node |  <ul><li>[x] Read </li><li>[x] Write </li></ul> |
+| PanelPlanar | _NotSupported_ | |   <ul><li>[ ] Read </li><li>[ ] Write </li></ul> |
 
 ## Properties
 
