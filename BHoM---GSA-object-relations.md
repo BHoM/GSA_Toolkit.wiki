@@ -69,4 +69,4 @@ For the MaterialType enum the following type in GSA will be used:
 | BarStrain | Beam Strains | Local | |
 | MeshResults | - | - | Mesh results not yet implemented |
 | GlobalReactions | Total Reactions | Global | Will be taken as the sum of the reactions at Restraints, Spring Supports, Ground Springs and Soild Supports |
-| ModalDynamics | Global Results - Dynamic Summary | Global | Will be taken as the sum of the reactions at Restraints, Spring Supports, Ground Springs and Soild Supports |
+| ModalDynamics | Global Results - Dynamic Summary | - | |
