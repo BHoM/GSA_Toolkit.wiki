@@ -35,9 +35,15 @@ For the MaterialType enum the following type in GSA will be used:
 | Glass | Glass | |
 | Cable | N/A | When read out non supported types will default to steel|
 
-## Section Profiles
+## Section Properties
 
-When pushing a section property, the adapter first tries to create a catalogue section (CAT) based on the name of the section. Bear in mind here that this will trump the numerical parameters of the section, that is, if the Section Name is equivalent to a catalogue section in GSA, the geometrical properties of the section being pushed will be ignored. If the creation of a catalogue section fails the toolkit reverts to trying to create a Standard section.
+When pushing a section property, the adapter first tries to create a catalogue section (CAT) based on the name of the section. Bear in mind here that this will trump the numerical parameters of the section, that is, if the Section Name is equivalent to a catalogue section in GSA, the geometrical properties of the section being pushed will be ignored. 
+
+If the creation of a catalogue section fails the toolkit will do slightly different things, depending on the section property used. 
+
+- Explicit and Cable sections will be turned into explicit section (EXP)
+- Concrete and Steel sections will be turned into Standard Section (STD)
+
 For the standard sections (STD) some properties will be ignored. This will be true for both creating and reading, these properties are:
 1. Any corner, fillet or toe radius
 1. Any weld size
