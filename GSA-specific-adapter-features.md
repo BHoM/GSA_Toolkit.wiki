@@ -16,3 +16,6 @@ By default the load combinations when pushed to GSA will become Analysis Tasks o
 ## Modifiers
 
 Section Properties for bars can make use of modifiers to change the various stiffness's. This can be done via the "ApplyModifiers" method in the Structure_Engine.
+
+## Dummy tag
+If the CustomData key "Dummy" is set for the bars, the a DUMMY tag will be applied to the object.
