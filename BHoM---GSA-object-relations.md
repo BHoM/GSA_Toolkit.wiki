@@ -64,7 +64,7 @@ As the catalogue name will differ from code to code, only the STD representation
 | ChannelProfile | STD CH | Toe and fillet radius ignored |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
 | CircleProfile| STD C ||<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
 | FabricatedBoxProfile | STD RHS | 1. GSA does not support different flange thicknesses. If different an error will be thrown <br> 2. Weld size ignored </br> |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
-| FabricatedISectionProfile | STD I <br> STD GI </br>| 1. STD I for equal flange sections, STD GI for others <br> 1. Weld size ignored </br> |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
+| FabricatedISectionProfile | STD I <br> STD GI </br>| 1. STD I for equal flange sections, STD GI for others <br> 2. Weld size ignored </br> |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
 | FreeFormProfile | _NotImplemented_ |  |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | GeneralisedFabricatedBoxProfile | _NotImplemented_ | |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | ISectionProfile| STD I | Toe and fillet radius ignored |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
