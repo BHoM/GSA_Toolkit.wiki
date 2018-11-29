@@ -11,4 +11,5 @@ The GSA_Toolkit contains methods for Pushing and pulling various BHoM Objects to
 - For comparison tables of the BHoM and GSA types and the level of implementation see [this page](https://github.com/BuroHappoldEngineering/GSA_Toolkit/wiki/BHoM---GSA-object-relations)
 
 - For a list of known issues please see [this page](https://github.com/BuroHappoldEngineering/GSA_Toolkit/wiki/Known-issues)
+
 - For features of the adapter specific to GSA see [this page](https://github.com/BuroHappoldEngineering/GSA_Toolkit/wiki/GSA-specific-adapter-features)
