@@ -97,7 +97,7 @@ As the catalogue name will differ from code to code, only the STD representation
 
 |BHoM Type | GSA  Type | Default Axis |Notes | Implementation |
 |:-----------|:----------|:---------|:---|:---|
-| NodeReaction | Nodal Result - Reaction | Global | <li>[x] Read </li>  | 
+| NodeReaction | Nodal Result - Reaction | Global | | <li>[x] Read </li>  | 
 | NodeDisplacement | Nodal Result - Displacements | Global | | <li>[x] Read </li>  | 
 | BarForce | Beam Forces and Moments | Local | | <li>[x] Read </li>  | 
 | BarDeformation | Beam Displacements | Local | | <li>[x] Read </li>  | 
