@@ -16,7 +16,7 @@ The following outlines what BHoM type that corresponds to each of the GSA types 
 |BHoM type | GSA type | Notes | Implementation |
 |:-----------|:----------|:---------|:---|
 | Material | Material | See material type for more details |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
-| ISectionProperty | Section Property | |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
+| SteelSection | CAT/STD section type | see [Section Properties](Section Properties) for more details|<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
 | IProperty2D | 2D Element Property | | <ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
 | LinkConstraint | Link Property | | <ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
 
