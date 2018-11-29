@@ -4,10 +4,7 @@ The following outlines what BHoM type that corresponds to each of the GSA types 
 
 |BHoM type | GSA type | Notes | Implementation |
 |:-----------|:----------|:---------|:---|
-| Bar  | Beam | For BarFEAType= Flexural| <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[x] Delete </li></ul>  | 
-| Bar  | Bar| For BarFEAType= Axial| <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[x] Delete </li></ul>  | 
-| Bar  | Tie| For BarFEAType= TensionOnly| <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[x] Delete </li></ul>  | 
-| Bar  | Strut| For BarFEAType= CompressionOnly| <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[x] Delete </li></ul>  | 
+| Bar  | Beam <br>Bar</br><br>Tie</br><br>Strut</br> | BarFEAType.Flexural -> Beam <br> BarFEAType.Axial -> Bar </br> <br> BarFEAType.TensionOnly -> Tie </br><br> BarFEAType.CompressionOnly -> Strut </br>| <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[x] Delete </li></ul>  | 
 | Node | Node | | <ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
 | MeshFace | Tri3/Quad4 | 3 Nodes - Tri3, 4 Nodes-Quad4  **BHoM class to be depricated** | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[x] Delete </li></ul>  | 
 | FeMesh | Tri3/Quad4 | While pushing will create one Tri3/Quad4 per face in the mesh | <ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
@@ -40,9 +37,7 @@ For the MaterialType enum the following type in GSA will be used:
 
 ## Section Profiles
 
-IN PRGRESS
-
-When pushing a section property, the adapter first tries to create a catalogue section (CAT) based on the name of the section. If that fails it reverts to trying to create a Standard section.
+When pushing a section property, the adapter first tries to create a catalogue section (CAT) based on the name of the section. Bear in mind here that this will trump the numerical parameters of the section, that is, if the Section Name is equivalent to a catalogue section in GSA, the geometrical properties of the section being pushed will be ignored. If the creation of a catalogue section fails the toolkit reverts to trying to create a Standard section.
 For the standard sections (STD) some properties will be ignored. This will be true for both creating and reading, these properties are:
 1. Any corner, fillet or toe radius
 1. Any weld size
@@ -51,20 +46,20 @@ As the catalogue name will differ from code to code, only the STD representation
 
 |BHoM Type | GSA Type | Notes | Implementation |
 |:---|:---|:---|:---|
-| AngleProfile | STD R | Toe and fillet radius ignored |<ul><li>[x] Read </li><li>[x] Write </li></ul> |
-| BoxProfile | STD RHS | Inner and outer corner radius ignored |<ul><li>[x] Read </li><li>[x] Write </li></ul> |
-| ChannelProfile | STD CH | Toe and fillet radius ignored |<ul><li>[x] Read </li><li>[x] Write </li></ul> |
-| CircleProfile| STD C ||<ul><li>[x] Read </li><li>[x] Write </li></ul> |
-| FabricatedBoxProfile | STD RHS | 1. GSA does not support different flange thicknesses. If different an error will be thrown <br> 2. Weld size ignored </br> |<ul><li>[x] Read </li><li>[x] Write </li></ul> |
-| FabricatedISectionProfile | STD I <br> STD GI </br>| 1. STD I for equal flange sections, STD GI for others <br> 1. Weld size ignored </br> |<ul><li>[x] Read </li><li>[x] Write </li></ul> |
-| FreeFormProfile | _NotImplemented_ |  |<ul><li>[x] Read </li><li>[x] Write </li></ul> |
-| GeneralisedFabricatedBoxProfile | _NotImplemented_ | |<ul><li>[x] Read </li><li>[x] Write </li></ul> |
-| ISectionProfile| STD I | Toe and fillet radius ignored |<ul><li>[x] Read </li><li>[x] Write </li></ul> |
-| KiteProfile | _NotSupported_  |  |<ul><li>[x] Read </li><li>[x] Write </li></ul> |
-| RectangleProfile | STD R | Corner radius ignored |<ul><li>[x] Read </li><li>[x] Write </li></ul> |
-| TSectionProfile | _NotSupported_ | |<ul><li>[ ] Read </li><li>[ ] Write </li></ul> |
-| TubeProfile | STD CHS | |<ul><li>[ ] Read </li><li>[ ] Write </li></ul> |
-| ZSectionProfile | _NotSupported_ | |<ul><li>[ ] Read </li><li>[ ] Write </li></ul> |
+| AngleProfile | STD R | Toe and fillet radius ignored |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
+| BoxProfile | STD RHS | Inner and outer corner radius ignored |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
+| ChannelProfile | STD CH | Toe and fillet radius ignored |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
+| CircleProfile| STD C ||<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
+| FabricatedBoxProfile | STD RHS | 1. GSA does not support different flange thicknesses. If different an error will be thrown <br> 2. Weld size ignored </br> |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
+| FabricatedISectionProfile | STD I <br> STD GI </br>| 1. STD I for equal flange sections, STD GI for others <br> 1. Weld size ignored </br> |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
+| FreeFormProfile | _NotImplemented_ |  |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
+| GeneralisedFabricatedBoxProfile | _NotImplemented_ | |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
+| ISectionProfile| STD I | Toe and fillet radius ignored |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
+| KiteProfile | _NotSupported_  |  |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
+| RectangleProfile | STD R | Corner radius ignored |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
+| TSectionProfile | _NotSupported_ | |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
+| TubeProfile | STD CHS | |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
+| ZSectionProfile | _NotSupported_ | |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
 
 ## Loading
 
