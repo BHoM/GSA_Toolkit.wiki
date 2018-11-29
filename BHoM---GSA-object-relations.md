@@ -19,7 +19,7 @@ The following outlines what BHoM type that corresponds to each of the GSA types 
 | SteelSection | CAT/STD section type | see [Section Properties](#Section-Properties) for more details|<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
 | ConcreteSection | CAT/STD section type | see [Section Properties](#Section-Properties) for more details|<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
 | ExplicitSection | CAT/EXP section type | see [Section Properties](#Section-Properties) for more details|<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
-| CableSection | CAT/EXP section type | <br>Will be created as an explicit section, and there by read out as such for a general case</br> see [Section Properties](#Section-Properties) for more details. |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
+| CableSection | CAT/EXP section type | Will be created as an explicit section, and there by read out as such for a general case<br>see [Section Properties](#Section-Properties) for more details.</br>  |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
 | CompositeSection | _NotSupported_ | |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | ConstantThickness | Shell | | <ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
 | LoadingPanelProperty | Load Panel | | <ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
@@ -97,12 +97,12 @@ As the catalogue name will differ from code to code, only the STD representation
 
 |BHoM Type | GSA  Type | Default Axis |Notes | Implementation |
 |:-----------|:----------|:---------|:---|:---|
-| NodeReaction | Nodal Result - Reaction | Global | | <li>[x] Read </li>  | 
-| NodeDisplacement | Nodal Result - Displacements | Global | | <li>[x] Read </li>  | 
-| BarForce | Beam Forces and Moments | Local | | <li>[x] Read </li>  | 
-| BarDeformation | Beam Displacements | Local | | <li>[x] Read </li>  | 
-| BarStress | Beam Stresses | Local | | <li>[x] Read </li>  | 
-| BarStrain | Beam Strains | Local | | <li>[x] Read </li>  | 
-| MeshResults | _Not Implemented_ | - | Mesh results not yet implemented | <li>[ ] Read </li>  | 
-| GlobalReactions | Total Reactions | Global | Will be taken as the sum of the reactions at Restraints, Spring Supports, Ground Springs and Soild Supports | <li>[x] Read </li>  | 
-| ModalDynamics | Global Results - Dynamic Summary | - | | <li>[x] Read </li>  | 
+| NodeReaction | Nodal Result - Reaction | Global | | <ul><li>[x] Read </li></ul>  | 
+| NodeDisplacement | Nodal Result - Displacements | Global | |  <ul><li>[x] Read </li></ul>  | 
+| BarForce | Beam Forces and Moments | Local | |  <ul><li>[x] Read </li></ul>  | 
+| BarDeformation | Beam Displacements | Local | |  <ul><li>[x] Read </li></ul>  | 
+| BarStress | Beam Stresses | Local | |  <ul><li>[x] Read </li></ul>  | 
+| BarStrain | Beam Strains | Local | |  <ul><li>[x] Read </li></ul>  | 
+| MeshResults | _Not Implemented_ | - | Mesh results not yet implemented |  <ul><li>[ ] Read </li></ul>  | 
+| GlobalReactions | Total Reactions | Global | Will be taken as the sum of the reactions at Restraints, Spring Supports, Ground Springs and Soild Supports |  <ul><li>[x] Read </li></ul>  | 
+| ModalDynamics | Global Results - Dynamic Summary | - | |  <ul><li>[x] Read </li></ul>  | 
