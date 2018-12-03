@@ -1,3 +1,4 @@
+# Known issues and limitations
 For general issues identified and planned to be fixed see [the issue page](https://github.com/BuroHappoldEngineering/GSA_Toolkit/issues).
 
 There are some known limitations with the GSA object model that might make some information get lost when pushing to the software. The known limitations are outlined below.
@@ -8,6 +9,8 @@ Missing properties:
 - TensileYieldStrength
 - StrainAtYield
 - DryDensity
+- DampingRatio
+- Type (MaterialType)
 
 ### Section Properties
 [Refer here](https://github.com/BuroHappoldEngineering/GSA_Toolkit/wiki/BHoM---GSA-object-relations#section-properties) for some more details.
@@ -16,3 +19,18 @@ Missing properties:
 - Fillet radii
 - Toe radii
 - Weld size
+
+For concrete sections:
+- Reinforcement
+- CentreY, CentreZ
+
+### Node Constraints
+Missing properties:
+- Name
+- TranslationX, TranslationY, TranslationZ
+- RotationX, RotationY, RotationZ
+
+### Releases
+- Translation and Rotation realease type is returned as 'spring' or 'fixed' only. ('damped', 'springPositive' etc. will all be returned as 'spring')
+- Name of release, release.StartRelease, release.EndRelease, is lost
+- Tags and customData is lost.
