@@ -2,6 +2,8 @@ The GSA_Toolkit contains methods for Pushing and pulling various BHoM Objects to
 
 ## General information
 
+-Using the BHoM
+
 - For general information about the BHoM adapter scheme please see [this page](https://github.com/BuroHappoldEngineering/BHoM_Documentation/wiki/The-Adapter-Interface).
 
 - For general information about the adapters communication with structural packages please see [this page](https://github.com/BuroHappoldEngineering/BHoM_Documentation/wiki/Structural-Adapters).
