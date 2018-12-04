@@ -34,3 +34,10 @@ Missing properties:
 - Translation and Rotation realease type is returned as 'spring' or 'fixed' only. ('damped', 'springPositive' etc. will all be returned as 'spring')
 - Name of release, release.StartRelease, release.EndRelease, is lost
 - Tags and customData is lost.
+
+### FEMesh
+Meshes pushed to GSA will be converted to meshes with only 1 Face. You can read more on the [GSA object relations page](https://github.com/BuroHappoldEngineering/GSA_Toolkit/wiki/BHoM---GSA-object-relations#elements)
+
+### Property2d
+Missing properties:
+- PanelType (Only returned as 'Slab')
