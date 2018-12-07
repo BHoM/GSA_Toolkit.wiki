@@ -9,8 +9,8 @@ Missing properties:
 - TensileYieldStrength
 - StrainAtYield
 - DryDensity
-- DampingRatio
-- Type (MaterialType)
+<!-- - DampingRatio
+- Type (MaterialType) -->
 
 ### Section Properties
 [Refer here](https://github.com/BuroHappoldEngineering/GSA_Toolkit/wiki/BHoM---GSA-object-relations#section-properties) for some more details.
@@ -27,16 +27,15 @@ For concrete sections:
 ### Node Constraints
 Missing properties:
 - Name
-- TranslationX, TranslationY, TranslationZ
-- RotationX, RotationY, RotationZ
+- Translation and Rotation (X, Y, Z) constraint type is returned as 'spring' or 'fixed' only. ('damped', 'springPositive' etc. will all be returned as 'spring')
 
 ### Releases
-- Translation and Rotation realease type is returned as 'spring' or 'fixed' only. ('damped', 'springPositive' etc. will all be returned as 'spring')
-- Name of release, release.StartRelease, release.EndRelease, is lost
-- Tags and customData is lost.
+- Translation and Rotation (X, Y, Z) realease type is returned as 'spring' or 'fixed' only. ('damped', 'springPositive' etc. will all be returned as 'spring')
+- Name of release, Name of release.StartRelease and release.EndRelease
 
 ### FEMesh
-Meshes pushed to GSA will be converted to meshes with only 1 Face. You can read more on the [GSA object relations page](https://github.com/BuroHappoldEngineering/GSA_Toolkit/wiki/BHoM---GSA-object-relations#elements)
+Meshes pushed to GSA will be converted to meshes with only 1 Face. You can read more on the [GSA object relations page.](https://github.com/BuroHappoldEngineering/GSA_Toolkit/wiki/BHoM---GSA-object-relations#elements)  
+Must have a property2D to be pushed.
 
 ### Property2d
 Missing properties:
