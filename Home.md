@@ -2,16 +2,16 @@ The GSA_Toolkit contains methods for Pushing and pulling various BHoM Objects to
 
 ## General information
 
--Using the BHoM
+- [Using the BHoM](https://github.com/BuroHappoldEngineering/BHoM_Documentation/wiki/Using-the-BHoM)
 
-- For general information about the BHoM adapter scheme please see [this page](https://github.com/BuroHappoldEngineering/BHoM_Documentation/wiki/The-Adapter-Interface).
+- [BHoM Adapter - General](https://github.com/BuroHappoldEngineering/BHoM_Documentation/wiki/The-Adapter-Interface).
 
-- For general information about the adapters communication with structural packages please see [this page](https://github.com/BuroHappoldEngineering/BHoM_Documentation/wiki/Structural-Adapters).
+- [Structural Adapters](https://github.com/BuroHappoldEngineering/BHoM_Documentation/wiki/Structural-Adapters).
 
-- For information about the structural conventions used in the BHoM please see [this page](https://github.com/BuroHappoldEngineering/BHoM_Documentation/wiki/BHoM-Structural-Conventions).
+- [Structural Conventions](https://github.com/BuroHappoldEngineering/BHoM_Documentation/wiki/BHoM-Structural-Conventions).
 
-- For comparison tables of the BHoM and GSA types and the level of implementation see [this page](https://github.com/BuroHappoldEngineering/GSA_Toolkit/wiki/BHoM---GSA-object-relations)
+- [Comparison tables of the BHoM and GSA types](https://github.com/BuroHappoldEngineering/GSA_Toolkit/wiki/BHoM---GSA-object-relations)
 
-- For a list of known issues please see [this page](https://github.com/BuroHappoldEngineering/GSA_Toolkit/wiki/Known-issues)
+- [Known issues](https://github.com/BuroHappoldEngineering/GSA_Toolkit/wiki/Known-issues)
 
-- For features of the adapter specific to GSA see [this page](https://github.com/BuroHappoldEngineering/GSA_Toolkit/wiki/GSA-specific-adapter-features)
+- [GSA specific features]https://github.com/BuroHappoldEngineering/GSA_Toolkit/wiki/GSA-specific-adapter-features)
