@@ -2,7 +2,7 @@ The GSA_Toolkit contains methods for Pushing and pulling various BHoM Objects to
 
 ## General information
 
-- [Using the BHoM](https://github.com/BuroHappoldEngineering/BHoM_Documentation/wiki/Using-the-BHoM)
+- [Using the BHoM](https://github.com/BuroHappoldEngineering/BHoM_Documentation/wiki/Using-the-BHoM#key-concept)
 
 - [Structural Conventions](https://github.com/BuroHappoldEngineering/BHoM_Documentation/wiki/BHoM-Structural-Conventions).
 
