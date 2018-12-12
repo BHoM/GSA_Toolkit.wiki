@@ -3,40 +3,53 @@ For general issues identified and planned to be fixed see [the issue page](https
 
 There are some known limitations with the GSA object model that might make some information get lost when pushing to the software. The known limitations are outlined below.
 
+### Node
+No known issues
+
+### Bar
+No known issues
+
+### Panel
+_Not supported_
+
+### FEMesh
+Meshes pushed to GSA will be converted to objects with only one mesh face each. This is a limitation due to how GSA is handling 2d elements.  
+FEMeshes must have a `SurfaceProperty` assigned to be pushed sucessfully.
+
 ### Materials
 Missing properties:
 - CompressiveYieldStrength
 - TensileYieldStrength
 - StrainAtYield
 - DryDensity
-<!-- - DampingRatio
-- Type (MaterialType) -->
 
 ### Section Properties
 [Refer here](https://github.com/BuroHappoldEngineering/GSA_Toolkit/wiki/BHoM---GSA-object-relations#section-properties) for some more details.
 Missing properties:
-- Corner radii
-- Fillet radii
-- Toe radii
+- Corner, toe and fillet radii
 - Weld size
+- Reinforcement (On concrete sections)
 
-For concrete sections:
-- Reinforcement
-- CentreY, CentreZ
+Limitations:
+- Small changes on area and other values depending on area (due to missing radii and weld size properties) 
+
+### Surface Properties
+Limitations:
+- PanelType (Always set to 'Slab' on read)
 
 ### Node Constraints
 Missing properties:
-- Name
-- Translation and Rotation (X, Y, Z) constraint type is returned as 'spring' or 'fixed' only. ('damped', 'springPositive' etc. will all be returned as 'spring')
+- Name  
 
-### Releases
-- Translation and Rotation (X, Y, Z) realease type is returned as 'spring' or 'fixed' only. ('damped', 'springPositive' etc. will all be returned as 'spring')
-- Name of release, Name of release.StartRelease and release.EndRelease
+Limitations:
+- Translation and Rotation (X, Y, Z) DOF type is set to 'spring' or 'fixed' only. All other constraints ('damped', 'springPositive' etc.) will all be set to 'spring'.
 
-### FEMesh
-Meshes pushed to GSA will be converted to meshes with only 1 Face. You can read more on the [GSA object relations page.](https://github.com/BuroHappoldEngineering/GSA_Toolkit/wiki/BHoM---GSA-object-relations#elements)  
-Must have a property2D to be pushed.
+### Bar Releases
+Missing Properties:
+- Name of release, Name of release.StartRelease and release.EndRelease  
 
-### Property2d
-Missing properties:
-- PanelType (Only returned as 'Slab')
+Limitations:  
+- Translation and Rotation (X, Y, Z) DOF type is set to 'spring' or 'fixed' only. All other constraints ('damped', 'springPositive' etc.) will all be set to 'spring'.
+
+### Rigid Links
+No known issues
