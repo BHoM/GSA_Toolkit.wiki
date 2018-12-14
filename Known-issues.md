@@ -1,20 +1,21 @@
-# Known issues and limitations
 For general issues identified and planned to be fixed see [the issue page](https://github.com/BuroHappoldEngineering/GSA_Toolkit/issues).
 
 There are some known limitations with the GSA object model that might make some information get lost when pushing to the software. The known limitations are outlined below.
 
+It is important that **all unique** section properties and materials, have a **unique name**, to be able to push all objects to GSA. Objects with the same name will be treated as the same object.
+
 ### Node
-No known issues
+No known issues. [Node constraints](#Node-Constraints) below
 
 ### Bar
-No known issues
+No known issues. [Bar releases](#Bar-Releases), [materials](#Materials) and [Section properties](#Section-Properties) below
 
 ### Panel
 _Not supported_
 
 ### FEMesh
 Meshes pushed to GSA will be converted to objects with only one mesh face each. This is a limitation due to how GSA is handling 2d elements.  
-FEMeshes must have a `SurfaceProperty` assigned to be pushed sucessfully.
+FEMeshes must have a [surface property](#Surface-Properties) assigned to be pushed sucessfully.
 
 ### Materials
 Missing properties:
@@ -31,7 +32,7 @@ Missing properties:
 - Reinforcement (On concrete sections)
 
 Limitations:
-- Small changes on area and other values depending on area (due to missing radii and weld size properties) 
+- Area and other related constants might get slightly changed due to the above mentioned missing radii and weld size properties
 
 ### Surface Properties
 Limitations:
