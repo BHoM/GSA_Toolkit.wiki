@@ -20,11 +20,10 @@ Therefore, you will need to:
 
 You can find additional information on BHoM and how to do your own scripts at the links below.
 
-## Additional info
-
+## Additional info on GSA_Toolkit
+- [GSA specific features](https://github.com/BHoM/GSA_Toolkit/wiki/GSA-specific-adapter-features)
 - [Comparison tables of the BHoM and GSA types](https://github.com/BHoM/GSA_Toolkit/wiki/BHoM---GSA-object-relations)
 - [Known issues](https://github.com/BHoM/GSA_Toolkit/wiki/Known-issues)
-- [GSA specific features](https://github.com/BHoM/GSA_Toolkit/wiki/GSA-specific-adapter-features)
 
 ## General guidance
 
