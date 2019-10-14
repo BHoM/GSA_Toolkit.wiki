@@ -20,18 +20,15 @@ Therefore, you will need to:
 
 You can find additional information on BHoM and how to do your own scripts at the links below.
 
+## Additional info
+
+- [Comparison tables of the BHoM and GSA types](https://github.com/BHoM/GSA_Toolkit/wiki/BHoM---GSA-object-relations)
+- [Known issues](https://github.com/BHoM/GSA_Toolkit/wiki/Known-issues)
+- [GSA specific features](https://github.com/BHoM/GSA_Toolkit/wiki/GSA-specific-adapter-features)
+
 ## General guidance
 
 - [Using the BHoM](https://github.com/BHoM/documentation/wiki/Using-the-BHoM#key-concept)
-
 - [Structural Conventions](https://github.com/BHoM/documentation/wiki/BHoM-Structural-Conventions).
-
 - [BHoM Adapter - General](https://github.com/BHoM/documentation/wiki/The-Adapter-Interface).
-
 - [Structural Adapters](https://github.com/BHoM/documentation/wiki/Structural-Adapters).
-
-- [Comparison tables of the BHoM and GSA types](https://github.com/BHoM/GSA_Toolkit/wiki/BHoM---GSA-object-relations)
-
-- [Known issues](https://github.com/BHoM/GSA_Toolkit/wiki/Known-issues)
-
-- [GSA specific features](https://github.com/BHoM/GSA_Toolkit/wiki/GSA-specific-adapter-features)
