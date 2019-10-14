@@ -13,10 +13,10 @@ Unlike other adapters, GSA software has an issue that does not allow us to start
 
 Therefore, you will need to:
 
-- Start up GSA
-- Create a new project or open up an existing one
-- Toggle the Adapter boolean on, so the Adapter gets attached to the process
-- Perform the Push (toggle the Push boolean on)
+1. Start up GSA
+1. Create a new project or open up an existing one
+1. Toggle the Adapter boolean on, so the Adapter gets attached to the process
+1. Perform the Push (toggle the Push boolean on)
 
 You can find additional information on BHoM and how to do your own scripts at the links below.
 
