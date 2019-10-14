@@ -1,7 +1,7 @@
 The GSA_Toolkit contains methods for Pushing and pulling various BHoM Objects to Oasys GSA. The toolkit is built and tested for GSA 8.7.0.45.
 
 ## How to use
-This is an example of a simple Push workflow in Grasshopper:
+The following is an example of a simple Push workflow in Grasshopper. It will look the same in Dynamo and logically the same in Excel.
 
 <img src="https://user-images.githubusercontent.com/6352844/66757356-e91b6280-ee93-11e9-85a1-742c3f7e4fe7.png" width=600>
 
