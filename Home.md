@@ -1,6 +1,23 @@
 The GSA_Toolkit contains methods for Pushing and pulling various BHoM Objects to Oasys GSA. The toolkit is built and tested for GSA 8.7.0.45.
 
-## General information
+## How to use
+This is an example of a simple Push workflow:
+
+<img src="https://user-images.githubusercontent.com/6352844/66757356-e91b6280-ee93-11e9-85a1-742c3f7e4fe7.png" width=600>
+
+Please **be aware of the following note** though:
+
+### Important note
+
+Unlike other adapters, GSA itself has an issue that does not allow us to start up the application from the Adapter.
+You will therefore need to:
+
+- Start up 
+
+
+You can find additional information on BHoM and how to do your own scripts at the links below.
+
+## General guidance
 
 - [Using the BHoM](https://github.com/BHoM/documentation/wiki/Using-the-BHoM#key-concept)
 
