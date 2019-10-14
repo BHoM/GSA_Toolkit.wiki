@@ -15,7 +15,7 @@ Therefore, you will need to:
 
 1. Start up GSA
 1. In GSA, create a new project or open up an existing one
-1. In Grasshopper/Dynam/Excel, toggle the Adapter boolean on, so the Adapter gets attached to the process
+1. In Grasshopper/Dynamo/Excel, toggle the Adapter boolean on, so the Adapter gets attached to the process
 1. Perform the Push (toggle the Push boolean on)
 
 You can find additional information on BHoM and how to do your own scripts at the links below.
