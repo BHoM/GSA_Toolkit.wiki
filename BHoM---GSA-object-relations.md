@@ -6,10 +6,10 @@ The following outlines what BHoM type that corresponds to each of the GSA types 
 |:-----------|:----------|:---------|:---|
 | Bar  | Beam <br>Bar</br><br>Tie</br><br>Strut</br> | BarFEAType.Flexural -> Beam <br> BarFEAType.Axial -> Bar </br> <br> BarFEAType.TensionOnly -> Tie </br><br> BarFEAType.CompressionOnly -> Strut </br>| <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[x] Delete </li></ul>  | 
 | Node | Node | | <ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
-| MeshFace | Tri3<br>Quad4</br> | **BHoM class to be depricated** <br>3 Nodes -> Tri3</br><br>4 Nodes -> Quad4</br>   | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[x] Delete </li></ul>  | 
 | FeMesh | Tri3<br>Quad4</br> | Creates one element per mesh face <br>When read from model, will create one FEMesh per element</br> <br> Three noded face -> Tri3</br><br>Four noded face -> Quad4</br> | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[x] Delete </li></ul>  | 
 | RigidLink | Link | Will create one link element for each  slave node | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[x] Delete </li></ul>  | 
-| PanelPlanar | _NotSupported_ | | <ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| Panel | _NotSupported_ | GSA does not contain a mesher, hence panels need to be meshed and turned into an FEMesh before being pushed. | <ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| Surface | _NotSupported_ | | <ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 
 ## Properties
 
