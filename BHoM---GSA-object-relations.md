@@ -18,6 +18,9 @@ The following outlines what BHoM type that corresponds to each of the GSA types 
 | Material | Material | See material type for more details |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
 | SteelSection | CAT/STD section type | see [Section Properties](#Section-Properties) for more details|<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
 | ConcreteSection | CAT/STD section type | see [Section Properties](#Section-Properties) for more details|<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
+| TimberSection | CAT/STD section type | see [Section Properties](#Section-Properties) for more details|<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
+| AluminiumSection | CAT/STD section type | see [Section Properties](#Section-Properties) for more details|<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
+| GenericSection | CAT/STD section type | see [Section Properties](#Section-Properties) for more details|<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
 | ExplicitSection | CAT/EXP section type | see [Section Properties](#Section-Properties) for more details|<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
 | CableSection | CAT/EXP section type | Will be created as an explicit section, and there by read out as such for a general case<br>see [Section Properties](#Section-Properties) for more details.</br>  |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
 | CompositeSection | _NotSupported_ | |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
