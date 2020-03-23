@@ -103,9 +103,10 @@ As the catalogue name will differ from code to code, only the STD representation
 | NodeReaction | Nodal Result - Reaction | Global | | <ul><li>[x] Read </li></ul>  | 
 | NodeDisplacement | Nodal Result - Displacements | Global | |  <ul><li>[x] Read </li></ul>  | 
 | BarForce | Beam Forces and Moments | Local | |  <ul><li>[x] Read </li></ul>  | 
-| BarDeformation | Beam Displacements | Local | |  <ul><li>[x] Read </li></ul>  | 
+| BarDeformation | _Not Implemented_ | Local | |  <ul><li>[ ] Read </li></ul>  | 
+| BarDisplacements | Beam Displacements | Global | |  <ul><li>[x] Read </li></ul>  | 
 | BarStress | Beam Stresses | Local | |  <ul><li>[x] Read </li></ul>  | 
-| BarStrain | Beam Strains | Local | |  <ul><li>[x] Read </li></ul>  | 
+| BarStrain | Beam Strains | Local | Only axial strain extracted |  <ul><li>[x] Read </li></ul>  | 
 | MeshResults | _Not Implemented_ | - | Mesh results not yet implemented |  <ul><li>[ ] Read </li></ul>  | 
 | GlobalReactions | Total Reactions | Global | Will be taken as the sum of the reactions at Restraints, Spring Supports, Ground Springs and Soild Supports |  <ul><li>[x] Read </li></ul>  | 
 | ModalDynamics | Global Results - Dynamic Summary | - | |  <ul><li>[x] Read </li></ul>  | 
