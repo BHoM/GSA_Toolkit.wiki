@@ -4,7 +4,7 @@ The following outlines what BHoM type that corresponds to each of the GSA types 
 
 |BHoM type | GSA type | Notes | Implementation |
 |:-----------|:----------|:---------|:---|
-| Bar  | Beam <br>Bar</br><br>Tie</br><br>Strut</br> | BarFEAType.Flexural -> Beam <br> BarFEAType.Axial -> Bar </br> <br> BarFEAType.TensionOnly -> Tie </br><br> BarFEAType.CompressionOnly -> Strut </br>| <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[x] Delete </li></ul>  | 
+| Bar  | Beam <br>Bar</br><br>Tie</br><br>Strut</br> | BarFEAType.Flexural -> Beam <br> BarFEAType.Axial -> Bar </br> <br> BarFEAType.TensionOnly -> Tie </br><br> BarFEAType.CompressionOnly -> Strut </br>| <ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
 | Node | Node | | <ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
 | FeMesh | Tri3<br>Quad4</br> | Creates one element per mesh face <br>When read from model, will create one FEMesh per element</br> <br> Three noded face -> Tri3</br><br>Four noded face -> Quad4</br> | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[x] Delete </li></ul>  | 
 | RigidLink | Link | Will create one link element for each  slave node | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[x] Delete </li></ul>  | 
