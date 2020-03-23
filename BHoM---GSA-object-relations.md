@@ -29,18 +29,18 @@ The following outlines what BHoM type that corresponds to each of the GSA types 
 
 ## Material type
 
-For the MaterialType enum the following type in GSA will be used:
+The BHoM materials will be converted to the following types and get the following enums set:
 
-|BHoM MaterialType | GSA Material Type | Notes | 
-|:-----------|:----------|:---------|
-| Aluminium | Aluminium | |
-| Steel | Steel | |
-| Concrete | Concrete | |
-| Timber | Wood | |
-| Rebar | N/A | When read out non supported types will default to steel|
-| Tendon | N/A | When read out non supported types will default to steel|
-| Glass | Glass | |
-| Cable | N/A | When read out non supported types will default to steel|
+|BHoM Material | GSA Material Model | GSA Material Type | Notes | Implementation |
+|:-----------|:----------|:---------|:---|:---|
+| Aluminium | Elastic isotropic | Aluminium | |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
+| Steel | Elastic isotropic | Steel | |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
+| Concrete | Elastic isotropic | Concrete | |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
+| Timber | Elastic orthotropic | Wood | |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
+| GenericIsotropic | Elastic isotropic | N/A | |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
+| GenericOrthotropic | Elastic orthotropic | N/A | |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
+
+Materials in GSA with any other material type will be pulled out as GenericIsotropic or GenericOrthotropic depending on the material model.
 
 ## Section Properties
 
